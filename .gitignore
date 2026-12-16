@@ -1,0 +1,7 @@
+.idea/
+target/
+*.iml
+*.db
+media/
+*.db
+media/
