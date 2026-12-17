@@ -1,4 +1,4 @@
-# SkullCrusher Motos — Gestión de Inventario y Ventas
+# SkullCrusher Motos — Gestión de Inventario y Ventas [Primer proyectito de primeros 2 semestre de carrera] 
 
 Aplicación de escritorio desarrollada en **Java 17 + JavaFX + SQLite** bajo arquitectura **MVC + DAO + Repository** para la Evaluación Final Transversal (DSY1102).
 
