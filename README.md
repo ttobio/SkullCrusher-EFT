@@ -1,6 +1,8 @@
-# SkullCrusher Motos — Gestión de Inventario y Ventas [Primer proyectito de primeros 2 semestre de carrera] 
+# SkullCrusher Motos — Gestión de Inventario y Ventas 
 
 Aplicación de escritorio desarrollada en **Java 17 + JavaFX + SQLite** bajo arquitectura **MVC + DAO + Repository** para la Evaluación Final Transversal (DSY1102).
+
+[Primer proyectito de primeros 2 semestre de carrera] 
 
 ## Características principales
 - **Modelo POO:** Clase abstracta `Moto`, herencia (`MotoDeportiva`, `MotoChopper`), interfaz `Comercializable` y enumeración `EstadoMoto` (`DISPONIBLE`, `RESERVADA`, `VENDIDA`).
